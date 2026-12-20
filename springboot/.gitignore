@@ -1,0 +1,6 @@
+# Fichiers générés ou propres à l'IDE, à ne pas versionner
+target/
+.idea/
+*.iml
+.vscode/
+.DS_Store

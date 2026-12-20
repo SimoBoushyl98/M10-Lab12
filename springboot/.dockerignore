@@ -1,0 +1,11 @@
+# Fichiers exclus du contexte de build Docker (le jar est reconstruit dans l'image)
+target/
+.git/
+.gitignore
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Dockerfile
+.dockerignore
+README.md

@@ -1,0 +1,11 @@
+# Fichiers locaux et résultats bruts volumineux
+.env
+results/raw/
+results/dashboard-runs/
+
+# AI assistant tooling (local only)
+.claude/
+CLAUDE.md
+AGENTS.md
+.mcp.json
+boost.json

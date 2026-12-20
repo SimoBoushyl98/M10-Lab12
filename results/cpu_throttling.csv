@@ -1,0 +1,4 @@
+container;nr_periods;nr_throttled;throttled_s;pct_periods_throttled
+spring_app;15535;9036;2762.4;58.2
+express_app;8185;7086;560.2;86.6
+laravel_app;8634;7578;3324.8;87.8

@@ -1,0 +1,2 @@
+API_KEY vide : les écritures ne sont pas protégées
+Product API Express démarrée sur le port 3000 (Swagger UI : /api-docs)

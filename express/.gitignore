@@ -1,0 +1,6 @@
+# Fichiers non versionnés : dépendances installées, secrets locaux et artefacts de l'éditeur.
+node_modules/
+npm-debug.log*
+.env
+coverage/
+.DS_Store

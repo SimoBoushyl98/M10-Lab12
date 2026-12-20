@@ -1,0 +1,298 @@
+# Spécification OpenAPI 3.0 de l'API Express de gestion de produits (LAB 11), écrite à la main.
+openapi: 3.0.3
+info:
+  title: Product API – Express
+  version: "1.0"
+  description: |
+    API REST de gestion de produits (Express 5 + MySQL).
+
+    - Les lectures (GET) sont publiques.
+    - Les écritures (POST, PUT, DELETE) exigent l'en-tête `Authorization: Bearer <API_KEY>`
+      lorsque la variable d'environnement `API_KEY` est définie.
+    - Toutes les erreurs renvoient un objet JSON contenant `status` et `message` (en français).
+    - Un identifiant non numérique (ex. `/api/products/abc`) est traité comme inexistant : 404.
+servers:
+  - url: /
+    description: Serveur courant (même origine que cette page Swagger UI)
+  - url: http://localhost:8082
+    description: Conteneur Docker (docker compose du LAB 11)
+  - url: http://localhost:3000
+    description: Lancement local (npm run dev)
+tags:
+  - name: Produits
+    description: CRUD des produits
+  - name: Supervision
+    description: Sonde de santé
+paths:
+  /api/products:
+    get:
+      tags: [Produits]
+      summary: Lister les produits
+      description: Renvoie tous les produits triés par id croissant, avec un filtre facultatif sur le nom.
+      operationId: listProducts
+      parameters:
+        - name: name
+          in: query
+          required: false
+          description: Sous-chaîne recherchée dans le nom (insensible à la casse).
+          schema:
+            type: string
+          example: samsung
+      responses:
+        "200":
+          description: Liste des produits (éventuellement vide).
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Product"
+    post:
+      tags: [Produits]
+      summary: Créer un produit
+      operationId: createProduct
+      security:
+        - apiKeyAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ProductInput"
+      responses:
+        "201":
+          description: Produit créé.
+          headers:
+            Location:
+              description: URL de la ressource créée.
+              schema:
+                type: string
+                example: /api/products/5
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Product"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+  /api/products/{id}:
+    parameters:
+      - $ref: "#/components/parameters/ProductId"
+    get:
+      tags: [Produits]
+      summary: Obtenir un produit par son id
+      operationId: getProduct
+      responses:
+        "200":
+          description: Produit trouvé.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Product"
+        "404":
+          $ref: "#/components/responses/NotFound"
+    put:
+      tags: [Produits]
+      summary: Remplacer un produit
+      description: Remplacement complet ; `quantity` absente repasse à 0 et `description` absente à null.
+      operationId: updateProduct
+      security:
+        - apiKeyAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ProductInput"
+      responses:
+        "200":
+          description: Produit mis à jour.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Product"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "404":
+          $ref: "#/components/responses/NotFound"
+    delete:
+      tags: [Produits]
+      summary: Supprimer un produit
+      operationId: deleteProduct
+      security:
+        - apiKeyAuth: []
+      responses:
+        "204":
+          description: Produit supprimé (pas de corps de réponse).
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "404":
+          $ref: "#/components/responses/NotFound"
+  /health:
+    get:
+      tags: [Supervision]
+      summary: Sonde de santé
+      description: Utilisée par le HEALTHCHECK Docker ; indique que le processus HTTP répond.
+      operationId: health
+      responses:
+        "200":
+          description: Service démarré.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status]
+                properties:
+                  status:
+                    type: string
+                    example: UP
+components:
+  securitySchemes:
+    apiKeyAuth:
+      type: http
+      scheme: bearer
+      description: "Clé API définie par la variable d'environnement API_KEY (ex. lab11-secret-key)."
+  parameters:
+    ProductId:
+      name: id
+      in: path
+      required: true
+      description: Identifiant du produit (entier positif).
+      schema:
+        type: integer
+        format: int64
+        minimum: 1
+      example: 1
+  schemas:
+    Product:
+      type: object
+      required: [id, name, description, price, quantity]
+      properties:
+        id:
+          type: integer
+          format: int64
+          example: 1
+        name:
+          type: string
+          example: Ordinateur portable Lenovo
+        description:
+          type: string
+          nullable: true
+          example: Ordinateur portable 15 pouces, 16 Go de RAM, SSD 512 Go
+        price:
+          type: number
+          format: double
+          example: 8500.0
+        quantity:
+          type: integer
+          format: int32
+          example: 10
+    ProductInput:
+      type: object
+      required: [name, price]
+      properties:
+        name:
+          type: string
+          minLength: 1
+          maxLength: 255
+          description: Obligatoire, non vide (les espaces en début et fin sont supprimés).
+          example: Souris Logitech MX Master 3S
+        description:
+          type: string
+          nullable: true
+          description: Facultative.
+          example: Souris sans fil ergonomique
+        price:
+          type: number
+          format: double
+          minimum: 0
+          maximum: 99999999.99
+          description: Nombre JSON (une chaîne comme "79.99" est refusée), arrondi à 2 décimales.
+          example: 899.0
+        quantity:
+          type: integer
+          format: int32
+          minimum: 0
+          maximum: 2147483647
+          default: 0
+          description: Facultative, 0 par défaut.
+          example: 15
+    Error:
+      type: object
+      required: [status, message]
+      properties:
+        status:
+          type: integer
+          example: 404
+        message:
+          type: string
+          example: "Produit introuvable (id : 42)"
+    ValidationError:
+      type: object
+      required: [status, message, errors]
+      properties:
+        status:
+          type: integer
+          example: 400
+        message:
+          type: string
+          example: Données du produit invalides
+        errors:
+          type: object
+          description: Message d'erreur par champ invalide.
+          additionalProperties:
+            type: string
+          example:
+            name: Le nom est obligatoire
+            price: Le prix doit être supérieur ou égal à 0
+  responses:
+    BadRequest:
+      description: |
+        Requête invalide : erreurs de validation (`ValidationError`, avec le détail par champ)
+        ou JSON mal formé (`Error`, sans `errors`).
+      content:
+        application/json:
+          schema:
+            anyOf:
+              - $ref: "#/components/schemas/ValidationError"
+              - $ref: "#/components/schemas/Error"
+          examples:
+            validation:
+              summary: Champs invalides
+              value:
+                status: 400
+                message: Données du produit invalides
+                errors:
+                  name: Le nom est obligatoire
+                  price: Le prix doit être supérieur ou égal à 0
+            malformedJson:
+              summary: JSON mal formé
+              value:
+                status: 400
+                message: "Corps de requête invalide : JSON mal formé"
+    Unauthorized:
+      description: Clé API absente ou incorrecte (uniquement si API_KEY est définie).
+      headers:
+        WWW-Authenticate:
+          schema:
+            type: string
+            example: Bearer
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
+          example:
+            status: 401
+            message: Clé API manquante ou invalide
+    NotFound:
+      description: Aucun produit ne correspond à cet id (ou id non numérique).
+      content:
+        application/json:
+          schema:
+            $ref: "#/components/schemas/Error"
+          example:
+            status: 404
+            message: "Produit introuvable (id : 42)"

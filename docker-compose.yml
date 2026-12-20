@@ -1,0 +1,100 @@
+# LAB 12 – étape 5 : les trois API sur la même base products_db, mêmes limites CPU/mémoire pour l'équité.
+# Lancement : docker compose up -d --build   (SPRING_HOST_PORT=8090 dans .env si le port 8080 est occupé)
+
+name: lab12
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: mysql_lab
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: products_db
+    ports:
+      - "${MYSQL_HOST_PORT:-3306}:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      # Schéma puis données, exécutés dans l'ordre au premier démarrage
+      - ./mysql/01-schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./mysql/02-seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -proot --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  spring:
+    build: ./springboot
+    image: lab12/springboot:latest
+    container_name: spring_app
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/products_db?useSSL=false&allowPublicKeyRetrieval=true
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: root
+      # Table créée par 01-schema.sql : Hibernate ne touche pas au schéma, et pas de données de démo
+      SPRING_JPA_HIBERNATE_DDL_AUTO: none
+      APP_SEED: "false"
+    ports:
+      - "${SPRING_HOST_PORT:-8080}:8080"
+    depends_on:
+      mysql:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 512M
+
+  express:
+    build: ./express
+    image: lab12/express:latest
+    container_name: express_app
+    environment:
+      DB_HOST: mysql
+      DB_USER: root
+      DB_PASSWORD: root
+      DB_NAME: products_db
+      DB_AUTO_MIGRATE: "false"
+      APP_SEED: "false"
+    ports:
+      - "${EXPRESS_HOST_PORT:-3000}:3000"
+    depends_on:
+      mysql:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 512M
+
+  laravel:
+    build: ./laravel
+    image: lab12/laravel:latest
+    container_name: laravel_app
+    environment:
+      APP_ENV: production
+      APP_DEBUG: "false"
+      LOG_CHANNEL: stderr
+      DB_CONNECTION: mysql
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_DATABASE: products_db
+      DB_USERNAME: root
+      DB_PASSWORD: root
+      # Aucune table Laravel (sessions, cache, jobs) n'est nécessaire : tout reste en mémoire
+      SESSION_DRIVER: array
+      CACHE_STORE: array
+      QUEUE_CONNECTION: sync
+    ports:
+      - "${LARAVEL_HOST_PORT:-8000}:8000"
+    depends_on:
+      mysql:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 512M
+
+volumes:
+  mysql_data:

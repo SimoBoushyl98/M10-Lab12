@@ -1,0 +1,25 @@
+23:13:06  spring_read_10
+23:14:54  express_read_10
+23:16:37  laravel_read_10
+23:18:24  spring_write_10
+23:20:17  express_write_10
+23:22:05  laravel_write_10
+23:23:53  spring_read_50
+23:25:41  express_read_50
+23:27:28  laravel_read_50
+23:29:14  spring_write_50
+23:30:59  express_write_50
+23:32:45  laravel_write_50
+23:34:30  spring_read_100
+23:36:15  express_read_100
+23:38:02  laravel_read_100
+23:39:49  spring_write_100
+23:41:34  express_write_100
+23:43:20  laravel_write_100
+23:45:05  spring_read_200
+23:46:52  express_read_200
+23:48:45  laravel_read_200
+23:50:33  spring_write_200
+23:52:17  express_write_200
+23:54:04  laravel_write_200
+23:55:50  terminé : résultats dans results/raw

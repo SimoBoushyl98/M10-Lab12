@@ -1,0 +1,17 @@
+# Fichiers exclus du contexte de build Docker : plus rapide, et aucun secret ni dépendance locale dans l'image.
+node_modules
+npm-debug.log*
+test
+.mocharc.json
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+.dockerignore
+Dockerfile
+README.md
+.vscode
+.idea
+.DS_Store
+coverage

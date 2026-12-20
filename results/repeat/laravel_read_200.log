@@ -1,0 +1,669 @@
+2026-12-02 00:05:50,722 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-02 00:05:50,742 INFO o.a.j.JMeter: Loading user properties from: /opt/apache-jmeter-5.6.3/bin/user.properties
+2026-12-02 00:05:50,743 INFO o.a.j.JMeter: Loading system properties from: /opt/apache-jmeter-5.6.3/bin/system.properties
+2026-12-02 00:05:50,743 INFO o.a.j.JMeter: Loading additional properties from: /tests/results.properties
+2026-12-02 00:05:50,744 INFO o.a.j.JMeter: Setting JMeter property: host=laravel
+2026-12-02 00:05:50,744 INFO o.a.j.JMeter: Setting JMeter property: port=8000
+2026-12-02 00:05:50,744 INFO o.a.j.JMeter: Setting JMeter property: read_threads=200
+2026-12-02 00:05:50,744 INFO o.a.j.JMeter: Setting JMeter property: write_threads=0
+2026-12-02 00:05:50,744 INFO o.a.j.JMeter: Setting JMeter property: rampup=10
+2026-12-02 00:05:50,744 INFO o.a.j.JMeter: Setting JMeter property: duration=60
+2026-12-02 00:05:50,749 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-02 00:05:50,750 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-02 00:05:50,750 INFO o.a.j.JMeter: java.version=21.0.13.1
+2026-12-02 00:05:50,750 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-02 00:05:50,750 INFO o.a.j.JMeter: os.name=Linux
+2026-12-02 00:05:50,750 INFO o.a.j.JMeter: os.arch=aarch64
+2026-12-02 00:05:50,751 INFO o.a.j.JMeter: os.version=6.12.67-linuxkit
+2026-12-02 00:05:50,751 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-02 00:05:50,751 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-02 00:05:50,751 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-02 00:05:50,751 INFO o.a.j.JMeter: Available Processors =8
+2026-12-02 00:05:50,760 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-02 00:05:50,760 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-02 00:05:50,760 INFO o.a.j.JMeter: JMeterHome=/opt/apache-jmeter-5.6.3
+2026-12-02 00:05:50,760 INFO o.a.j.JMeter: user.dir  =/tests
+2026-12-02 00:05:50,761 INFO o.a.j.JMeter: PWD       =/tests
+2026-12-02 00:05:50,761 INFO o.a.j.JMeter: IP: 172.24.0.6 Name: a52633ee71a3 FullName: a52633ee71a3
+2026-12-02 00:05:50,773 INFO o.a.j.s.FileServer: Default base='/tests'
+2026-12-02 00:05:50,774 INFO o.a.j.s.FileServer: Set new base='/tests'
+2026-12-02 00:05:50,953 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-02 00:05:50,976 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-02 00:05:50,986 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-02 00:05:50,992 INFO o.a.j.s.SaveService: Loading file: /tests/testplan.jmx
+2026-12-02 00:05:51,046 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-02 00:05:51,047 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-02 00:05:51,047 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-02 00:05:51,047 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-02 00:05:51,047 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-02 00:05:51,047 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-02 00:05:51,063 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-02 00:05:51,085 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-02 00:05:51,086 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-02 00:05:51,092 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-02 00:05:51,096 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-02 00:05:51,097 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-02 00:05:51,173 INFO o.a.j.JMeter: Running test (1796169951173)
+2026-12-02 00:05:51,204 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Lecture : GET /api/products
+2026-12-02 00:05:51,204 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group Lecture : GET /api/products.
+2026-12-02 00:05:51,204 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-02 00:05:51,205 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=200 ramp-up=10 delayedStart=false
+2026-12-02 00:05:51,211 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-1
+2026-12-02 00:05:51,233 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = a52633ee71a3
+2026-12-02 00:05:51,247 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-02 00:05:51,251 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-02 00:05:51,252 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-02 00:05:51,253 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-02 00:05:51,254 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-02 00:05:51,258 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-2
+2026-12-02 00:05:51,308 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-3
+2026-12-02 00:05:51,357 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-4
+2026-12-02 00:05:51,403 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-02 00:05:51,403 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : Écriture : POST, PUT, DELETE
+2026-12-02 00:05:51,404 INFO o.a.j.e.StandardJMeterEngine: Starting 0 threads for group Écriture : POST, PUT, DELETE.
+2026-12-02 00:05:51,404 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-02 00:05:51,404 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=0 ramp-up=10 delayedStart=false
+2026-12-02 00:05:51,404 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2026-12-02 00:05:51,405 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-02 00:05:51,408 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-5
+2026-12-02 00:05:51,456 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-6
+2026-12-02 00:05:51,510 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-7
+2026-12-02 00:05:51,558 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-8
+2026-12-02 00:05:51,610 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-9
+2026-12-02 00:05:51,657 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-10
+2026-12-02 00:05:51,708 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-11
+2026-12-02 00:05:51,758 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-12
+2026-12-02 00:05:51,808 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-13
+2026-12-02 00:05:51,856 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-14
+2026-12-02 00:05:51,911 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-15
+2026-12-02 00:05:51,957 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-16
+2026-12-02 00:05:52,008 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-17
+2026-12-02 00:05:52,062 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-18
+2026-12-02 00:05:52,107 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-19
+2026-12-02 00:05:52,160 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-20
+2026-12-02 00:05:52,207 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-21
+2026-12-02 00:05:52,257 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-22
+2026-12-02 00:05:52,307 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-23
+2026-12-02 00:05:52,358 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-24
+2026-12-02 00:05:52,408 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-25
+2026-12-02 00:05:52,459 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-26
+2026-12-02 00:05:52,507 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-27
+2026-12-02 00:05:52,558 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-28
+2026-12-02 00:05:52,607 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-29
+2026-12-02 00:05:52,657 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-30
+2026-12-02 00:05:52,706 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-31
+2026-12-02 00:05:52,756 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-32
+2026-12-02 00:05:52,808 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-33
+2026-12-02 00:05:52,857 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-34
+2026-12-02 00:05:52,908 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-35
+2026-12-02 00:05:52,958 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-36
+2026-12-02 00:05:53,007 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-37
+2026-12-02 00:05:53,061 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-38
+2026-12-02 00:05:53,107 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-39
+2026-12-02 00:05:53,157 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-40
+2026-12-02 00:05:53,206 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-41
+2026-12-02 00:05:53,258 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-42
+2026-12-02 00:05:53,306 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-43
+2026-12-02 00:05:53,356 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-44
+2026-12-02 00:05:53,408 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-45
+2026-12-02 00:05:53,459 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-46
+2026-12-02 00:05:53,507 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-47
+2026-12-02 00:05:53,559 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-48
+2026-12-02 00:05:53,610 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-49
+2026-12-02 00:05:53,658 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-50
+2026-12-02 00:05:53,710 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-51
+2026-12-02 00:05:53,764 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-52
+2026-12-02 00:05:53,811 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-53
+2026-12-02 00:05:53,860 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-54
+2026-12-02 00:05:53,910 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-55
+2026-12-02 00:05:53,958 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-56
+2026-12-02 00:05:54,010 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-57
+2026-12-02 00:05:54,059 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-58
+2026-12-02 00:05:54,107 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-59
+2026-12-02 00:05:54,159 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-60
+2026-12-02 00:05:54,209 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-61
+2026-12-02 00:05:54,258 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-62
+2026-12-02 00:05:54,307 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-63
+2026-12-02 00:05:54,357 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-64
+2026-12-02 00:05:54,406 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-65
+2026-12-02 00:05:54,459 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-66
+2026-12-02 00:05:54,508 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-67
+2026-12-02 00:05:54,558 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-68
+2026-12-02 00:05:54,607 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-69
+2026-12-02 00:05:54,660 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-70
+2026-12-02 00:05:54,710 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-71
+2026-12-02 00:05:54,756 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-72
+2026-12-02 00:05:54,807 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-73
+2026-12-02 00:05:54,866 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-74
+2026-12-02 00:05:54,907 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-75
+2026-12-02 00:05:54,957 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-76
+2026-12-02 00:05:55,008 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-77
+2026-12-02 00:05:55,059 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-78
+2026-12-02 00:05:55,108 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-79
+2026-12-02 00:05:55,165 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-80
+2026-12-02 00:05:55,208 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-81
+2026-12-02 00:05:55,277 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-82
+2026-12-02 00:05:55,380 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-84
+2026-12-02 00:05:55,311 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-83
+2026-12-02 00:05:55,419 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-85
+2026-12-02 00:05:55,461 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-86
+2026-12-02 00:05:55,507 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-87
+2026-12-02 00:05:55,559 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-88
+2026-12-02 00:05:55,608 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-89
+2026-12-02 00:05:55,665 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-90
+2026-12-02 00:05:55,708 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-91
+2026-12-02 00:05:55,778 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-92
+2026-12-02 00:05:55,809 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-93
+2026-12-02 00:05:55,856 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-94
+2026-12-02 00:05:55,915 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-95
+2026-12-02 00:05:55,962 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-96
+2026-12-02 00:05:56,006 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-97
+2026-12-02 00:05:56,058 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-98
+2026-12-02 00:05:56,108 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-99
+2026-12-02 00:05:56,158 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-100
+2026-12-02 00:05:56,206 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-101
+2026-12-02 00:05:56,258 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-102
+2026-12-02 00:05:56,308 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-103
+2026-12-02 00:05:56,361 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-104
+2026-12-02 00:05:56,407 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-105
+2026-12-02 00:05:56,455 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-106
+2026-12-02 00:05:56,505 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-107
+2026-12-02 00:05:56,557 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-108
+2026-12-02 00:05:56,605 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-109
+2026-12-02 00:05:56,666 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-110
+2026-12-02 00:05:56,708 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-111
+2026-12-02 00:05:56,762 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-112
+2026-12-02 00:05:56,807 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-113
+2026-12-02 00:05:56,862 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-114
+2026-12-02 00:05:56,923 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-115
+2026-12-02 00:05:56,978 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-116
+2026-12-02 00:05:57,013 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-117
+2026-12-02 00:05:57,063 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-118
+2026-12-02 00:05:57,114 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-119
+2026-12-02 00:05:57,161 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-120
+2026-12-02 00:05:57,207 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-121
+2026-12-02 00:05:57,257 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-122
+2026-12-02 00:05:57,306 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-123
+2026-12-02 00:05:57,358 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-124
+2026-12-02 00:05:57,406 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-125
+2026-12-02 00:05:57,459 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-126
+2026-12-02 00:05:57,512 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-127
+2026-12-02 00:05:57,559 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-128
+2026-12-02 00:05:57,607 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-129
+2026-12-02 00:05:57,657 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-130
+2026-12-02 00:05:57,709 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-131
+2026-12-02 00:05:57,757 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-132
+2026-12-02 00:05:57,811 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-133
+2026-12-02 00:05:57,858 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-134
+2026-12-02 00:05:57,907 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-135
+2026-12-02 00:05:57,959 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-136
+2026-12-02 00:05:58,012 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-137
+2026-12-02 00:05:58,058 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-138
+2026-12-02 00:05:58,112 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-139
+2026-12-02 00:05:58,162 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-140
+2026-12-02 00:05:58,209 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-141
+2026-12-02 00:05:58,257 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-142
+2026-12-02 00:05:58,308 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-143
+2026-12-02 00:05:58,359 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-144
+2026-12-02 00:05:58,410 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-145
+2026-12-02 00:05:58,458 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-146
+2026-12-02 00:05:58,506 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-147
+2026-12-02 00:05:58,559 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-148
+2026-12-02 00:05:58,610 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-149
+2026-12-02 00:05:58,658 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-150
+2026-12-02 00:05:58,708 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-151
+2026-12-02 00:05:58,764 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-152
+2026-12-02 00:05:58,809 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-153
+2026-12-02 00:05:58,858 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-154
+2026-12-02 00:05:58,907 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-155
+2026-12-02 00:05:58,959 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-156
+2026-12-02 00:05:59,007 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-157
+2026-12-02 00:05:59,075 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-158
+2026-12-02 00:05:59,108 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-159
+2026-12-02 00:05:59,157 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-160
+2026-12-02 00:05:59,207 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-161
+2026-12-02 00:05:59,256 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-162
+2026-12-02 00:05:59,307 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-163
+2026-12-02 00:05:59,357 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-164
+2026-12-02 00:05:59,407 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-165
+2026-12-02 00:05:59,462 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-166
+2026-12-02 00:05:59,511 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-167
+2026-12-02 00:05:59,558 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-168
+2026-12-02 00:05:59,607 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-169
+2026-12-02 00:05:59,657 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-170
+2026-12-02 00:05:59,709 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-171
+2026-12-02 00:05:59,758 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-172
+2026-12-02 00:05:59,809 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-173
+2026-12-02 00:05:59,858 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-174
+2026-12-02 00:05:59,909 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-175
+2026-12-02 00:05:59,958 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-176
+2026-12-02 00:06:00,008 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-177
+2026-12-02 00:06:00,056 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-178
+2026-12-02 00:06:00,067 INFO o.a.j.r.Summariser: summary +    572 in 00:00:09 =   64.4/s Avg:  1066 Min:    20 Max:  2147 Err:     0 (0.00%) Active: 178 Started: 178 Finished: 0
+2026-12-02 00:06:00,109 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-179
+2026-12-02 00:06:00,159 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-180
+2026-12-02 00:06:00,211 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-181
+2026-12-02 00:06:00,257 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-182
+2026-12-02 00:06:00,310 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-183
+2026-12-02 00:06:00,357 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-184
+2026-12-02 00:06:00,408 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-185
+2026-12-02 00:06:00,458 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-186
+2026-12-02 00:06:00,507 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-187
+2026-12-02 00:06:00,558 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-188
+2026-12-02 00:06:00,612 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-189
+2026-12-02 00:06:00,656 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-190
+2026-12-02 00:06:00,706 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-191
+2026-12-02 00:06:00,757 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-192
+2026-12-02 00:06:00,807 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-193
+2026-12-02 00:06:00,867 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-194
+2026-12-02 00:06:00,908 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-195
+2026-12-02 00:06:00,958 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-196
+2026-12-02 00:06:01,012 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-197
+2026-12-02 00:06:01,059 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-198
+2026-12-02 00:06:01,109 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-199
+2026-12-02 00:06:01,159 INFO o.a.j.t.JMeterThread: Thread started: Lecture : GET /api/products 1-200
+2026-12-02 00:06:30,082 INFO o.a.j.r.Summariser: summary +   2085 in 00:00:30 =   69.4/s Avg:  2829 Min:  1902 Max:  3391 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-02 00:06:30,093 INFO o.a.j.r.Summariser: summary =   2657 in 00:00:39 =   68.3/s Avg:  2449 Min:    20 Max:  3391 Err:     0 (0.00%)
+2026-12-02 00:06:51,284 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-69
+2026-12-02 00:06:51,289 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-69
+2026-12-02 00:06:51,284 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-5
+2026-12-02 00:06:51,291 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-70
+2026-12-02 00:06:51,292 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-57
+2026-12-02 00:06:51,294 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-70
+2026-12-02 00:06:51,294 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-57
+2026-12-02 00:06:51,294 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-18
+2026-12-02 00:06:51,295 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-18
+2026-12-02 00:06:51,293 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-5
+2026-12-02 00:06:51,392 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-59
+2026-12-02 00:06:51,394 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-59
+2026-12-02 00:06:51,481 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-169
+2026-12-02 00:06:51,485 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-169
+2026-12-02 00:06:51,483 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-104
+2026-12-02 00:06:51,487 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-14
+2026-12-02 00:06:51,486 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-7
+2026-12-02 00:06:51,486 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-29
+2026-12-02 00:06:51,486 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-47
+2026-12-02 00:06:51,491 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-47
+2026-12-02 00:06:51,485 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-136
+2026-12-02 00:06:51,492 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-136
+2026-12-02 00:06:51,490 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-29
+2026-12-02 00:06:51,489 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-7
+2026-12-02 00:06:51,489 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-168
+2026-12-02 00:06:51,488 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-14
+2026-12-02 00:06:51,494 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-168
+2026-12-02 00:06:51,488 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-104
+2026-12-02 00:06:51,580 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-132
+2026-12-02 00:06:51,580 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-72
+2026-12-02 00:06:51,583 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-132
+2026-12-02 00:06:51,584 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-171
+2026-12-02 00:06:51,585 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-174
+2026-12-02 00:06:51,588 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-174
+2026-12-02 00:06:51,588 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-173
+2026-12-02 00:06:51,587 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-72
+2026-12-02 00:06:51,588 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-173
+2026-12-02 00:06:51,588 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-171
+2026-12-02 00:06:51,590 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-73
+2026-12-02 00:06:51,592 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-73
+2026-12-02 00:06:51,683 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-58
+2026-12-02 00:06:51,687 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-58
+2026-12-02 00:06:51,686 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-110
+2026-12-02 00:06:51,691 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-110
+2026-12-02 00:06:51,683 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-26
+2026-12-02 00:06:51,693 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-26
+2026-12-02 00:06:51,683 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-106
+2026-12-02 00:06:51,695 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-106
+2026-12-02 00:06:51,683 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-172
+2026-12-02 00:06:51,695 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-172
+2026-12-02 00:06:51,781 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-139
+2026-12-02 00:06:51,788 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-179
+2026-12-02 00:06:51,788 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-71
+2026-12-02 00:06:51,789 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-71
+2026-12-02 00:06:51,787 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-74
+2026-12-02 00:06:51,786 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-28
+2026-12-02 00:06:51,791 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-28
+2026-12-02 00:06:51,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-12
+2026-12-02 00:06:51,783 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-108
+2026-12-02 00:06:51,791 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-181
+2026-12-02 00:06:51,792 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-108
+2026-12-02 00:06:51,790 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-74
+2026-12-02 00:06:51,792 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-181
+2026-12-02 00:06:51,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-107
+2026-12-02 00:06:51,789 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-139
+2026-12-02 00:06:51,789 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-179
+2026-12-02 00:06:51,793 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-107
+2026-12-02 00:06:51,792 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-12
+2026-12-02 00:06:51,883 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-15
+2026-12-02 00:06:51,886 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-15
+2026-12-02 00:06:51,887 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-77
+2026-12-02 00:06:51,887 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-77
+2026-12-02 00:06:51,982 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-100
+2026-12-02 00:06:51,984 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-100
+2026-12-02 00:06:51,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-13
+2026-12-02 00:06:51,983 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-32
+2026-12-02 00:06:51,987 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-36
+2026-12-02 00:06:51,990 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-32
+2026-12-02 00:06:51,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-40
+2026-12-02 00:06:51,991 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-40
+2026-12-02 00:06:51,991 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-36
+2026-12-02 00:06:51,990 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-30
+2026-12-02 00:06:51,988 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-176
+2026-12-02 00:06:51,987 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-13
+2026-12-02 00:06:51,991 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-39
+2026-12-02 00:06:51,992 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-30
+2026-12-02 00:06:51,992 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-39
+2026-12-02 00:06:51,992 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-176
+2026-12-02 00:06:52,080 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-99
+2026-12-02 00:06:52,082 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-99
+2026-12-02 00:06:52,083 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-175
+2026-12-02 00:06:52,088 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-63
+2026-12-02 00:06:52,088 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-175
+2026-12-02 00:06:52,088 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-180
+2026-12-02 00:06:52,083 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-177
+2026-12-02 00:06:52,092 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-177
+2026-12-02 00:06:52,086 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-41
+2026-12-02 00:06:52,093 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-180
+2026-12-02 00:06:52,092 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-63
+2026-12-02 00:06:52,092 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-140
+2026-12-02 00:06:52,094 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-41
+2026-12-02 00:06:52,094 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-140
+2026-12-02 00:06:52,193 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-135
+2026-12-02 00:06:52,194 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-135
+2026-12-02 00:06:52,193 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-9
+2026-12-02 00:06:52,194 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-143
+2026-12-02 00:06:52,193 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-76
+2026-12-02 00:06:52,193 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-79
+2026-12-02 00:06:52,193 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-138
+2026-12-02 00:06:52,196 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-76
+2026-12-02 00:06:52,196 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-143
+2026-12-02 00:06:52,196 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-9
+2026-12-02 00:06:52,196 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-138
+2026-12-02 00:06:52,196 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-79
+2026-12-02 00:06:52,206 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-178
+2026-12-02 00:06:52,206 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-183
+2026-12-02 00:06:52,207 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-178
+2026-12-02 00:06:52,207 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-183
+2026-12-02 00:06:52,286 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-22
+2026-12-02 00:06:52,289 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-22
+2026-12-02 00:06:52,287 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-21
+2026-12-02 00:06:52,295 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-21
+2026-12-02 00:06:52,292 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-191
+2026-12-02 00:06:52,292 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-144
+2026-12-02 00:06:52,296 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-75
+2026-12-02 00:06:52,296 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-191
+2026-12-02 00:06:52,297 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-144
+2026-12-02 00:06:52,297 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-75
+2026-12-02 00:06:52,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-109
+2026-12-02 00:06:52,384 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-109
+2026-12-02 00:06:52,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-60
+2026-12-02 00:06:52,387 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-78
+2026-12-02 00:06:52,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-141
+2026-12-02 00:06:52,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-112
+2026-12-02 00:06:52,388 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-60
+2026-12-02 00:06:52,393 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-78
+2026-12-02 00:06:52,393 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-112
+2026-12-02 00:06:52,393 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-141
+2026-12-02 00:06:52,480 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-34
+2026-12-02 00:06:52,480 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-34
+2026-12-02 00:06:52,526 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-111
+2026-12-02 00:06:52,526 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-111
+2026-12-02 00:06:52,528 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-117
+2026-12-02 00:06:52,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-188
+2026-12-02 00:06:52,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-8
+2026-12-02 00:06:52,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-3
+2026-12-02 00:06:52,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-48
+2026-12-02 00:06:52,527 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-137
+2026-12-02 00:06:52,541 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-3
+2026-12-02 00:06:52,536 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-8
+2026-12-02 00:06:52,535 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-188
+2026-12-02 00:06:52,530 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-117
+2026-12-02 00:06:52,549 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-137
+2026-12-02 00:06:52,541 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-48
+2026-12-02 00:06:52,680 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-185
+2026-12-02 00:06:52,680 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-185
+2026-12-02 00:06:52,684 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-11
+2026-12-02 00:06:52,686 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-38
+2026-12-02 00:06:52,686 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-11
+2026-12-02 00:06:52,687 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-38
+2026-12-02 00:06:52,690 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-148
+2026-12-02 00:06:52,691 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-148
+2026-12-02 00:06:52,780 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-189
+2026-12-02 00:06:52,781 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-149
+2026-12-02 00:06:52,783 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-149
+2026-12-02 00:06:52,781 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-189
+2026-12-02 00:06:52,787 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-186
+2026-12-02 00:06:52,783 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-146
+2026-12-02 00:06:52,787 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-186
+2026-12-02 00:06:52,781 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-151
+2026-12-02 00:06:52,787 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-198
+2026-12-02 00:06:52,788 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-198
+2026-12-02 00:06:52,784 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-184
+2026-12-02 00:06:52,788 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-151
+2026-12-02 00:06:52,788 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-146
+2026-12-02 00:06:52,789 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-184
+2026-12-02 00:06:52,880 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-147
+2026-12-02 00:06:52,882 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-147
+2026-12-02 00:06:52,883 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-119
+2026-12-02 00:06:52,886 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-119
+2026-12-02 00:06:52,882 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-65
+2026-12-02 00:06:52,888 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-65
+2026-12-02 00:06:52,886 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-33
+2026-12-02 00:06:52,889 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-33
+2026-12-02 00:06:52,885 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-84
+2026-12-02 00:06:52,891 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-84
+2026-12-02 00:06:52,887 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-196
+2026-12-02 00:06:52,887 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-142
+2026-12-02 00:06:52,892 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-196
+2026-12-02 00:06:52,893 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-142
+2026-12-02 00:06:52,980 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-50
+2026-12-02 00:06:52,985 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-64
+2026-12-02 00:06:52,984 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-80
+2026-12-02 00:06:52,983 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-17
+2026-12-02 00:06:52,987 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-80
+2026-12-02 00:06:52,987 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-17
+2026-12-02 00:06:52,982 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-145
+2026-12-02 00:06:52,982 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-31
+2026-12-02 00:06:52,981 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-61
+2026-12-02 00:06:52,988 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-145
+2026-12-02 00:06:52,988 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-61
+2026-12-02 00:06:52,987 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-64
+2026-12-02 00:06:52,986 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-187
+2026-12-02 00:06:52,986 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-50
+2026-12-02 00:06:52,988 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-31
+2026-12-02 00:06:52,989 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-187
+2026-12-02 00:06:53,081 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-120
+2026-12-02 00:06:53,083 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-120
+2026-12-02 00:06:53,082 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-200
+2026-12-02 00:06:53,086 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-115
+2026-12-02 00:06:53,082 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-20
+2026-12-02 00:06:53,086 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-115
+2026-12-02 00:06:53,081 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-193
+2026-12-02 00:06:53,086 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-20
+2026-12-02 00:06:53,086 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-113
+2026-12-02 00:06:53,086 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-200
+2026-12-02 00:06:53,088 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-193
+2026-12-02 00:06:53,088 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-81
+2026-12-02 00:06:53,091 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-113
+2026-12-02 00:06:53,091 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-81
+2026-12-02 00:06:53,183 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-114
+2026-12-02 00:06:53,191 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-62
+2026-12-02 00:06:53,189 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-195
+2026-12-02 00:06:53,186 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-150
+2026-12-02 00:06:53,193 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-195
+2026-12-02 00:06:53,184 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-116
+2026-12-02 00:06:53,195 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-116
+2026-12-02 00:06:53,183 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-54
+2026-12-02 00:06:53,195 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-54
+2026-12-02 00:06:53,194 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-150
+2026-12-02 00:06:53,192 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-62
+2026-12-02 00:06:53,192 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-114
+2026-12-02 00:06:53,280 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-182
+2026-12-02 00:06:53,287 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-156
+2026-12-02 00:06:53,287 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-197
+2026-12-02 00:06:53,288 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-197
+2026-12-02 00:06:53,286 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-154
+2026-12-02 00:06:53,288 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-154
+2026-12-02 00:06:53,282 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-25
+2026-12-02 00:06:53,282 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-118
+2026-12-02 00:06:53,290 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-49
+2026-12-02 00:06:53,288 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-156
+2026-12-02 00:06:53,292 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-49
+2026-12-02 00:06:53,287 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-182
+2026-12-02 00:06:53,292 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-118
+2026-12-02 00:06:53,291 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-25
+2026-12-02 00:06:53,380 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-121
+2026-12-02 00:06:53,390 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-194
+2026-12-02 00:06:53,390 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-192
+2026-12-02 00:06:53,392 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-192
+2026-12-02 00:06:53,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-51
+2026-12-02 00:06:53,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-153
+2026-12-02 00:06:53,393 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-51
+2026-12-02 00:06:53,392 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-194
+2026-12-02 00:06:53,391 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-86
+2026-12-02 00:06:53,391 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-121
+2026-12-02 00:06:53,393 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-153
+2026-12-02 00:06:53,394 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-86
+2026-12-02 00:06:53,481 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-1
+2026-12-02 00:06:53,482 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-1
+2026-12-02 00:06:53,484 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-124
+2026-12-02 00:06:53,484 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-124
+2026-12-02 00:06:53,486 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-122
+2026-12-02 00:06:53,487 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-122
+2026-12-02 00:06:53,488 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-2
+2026-12-02 00:06:53,485 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-82
+2026-12-02 00:06:53,485 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-16
+2026-12-02 00:06:53,493 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-82
+2026-12-02 00:06:53,493 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-2
+2026-12-02 00:06:53,493 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-16
+2026-12-02 00:06:53,582 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-44
+2026-12-02 00:06:53,583 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-155
+2026-12-02 00:06:53,583 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-43
+2026-12-02 00:06:53,586 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-43
+2026-12-02 00:06:53,585 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-190
+2026-12-02 00:06:53,584 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-163
+2026-12-02 00:06:53,589 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-163
+2026-12-02 00:06:53,589 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-160
+2026-12-02 00:06:53,584 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-158
+2026-12-02 00:06:53,589 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-158
+2026-12-02 00:06:53,584 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-44
+2026-12-02 00:06:53,589 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-160
+2026-12-02 00:06:53,588 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-190
+2026-12-02 00:06:53,589 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-66
+2026-12-02 00:06:53,586 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-155
+2026-12-02 00:06:53,590 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-66
+2026-12-02 00:06:53,682 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-10
+2026-12-02 00:06:53,685 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-10
+2026-12-02 00:06:53,684 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-53
+2026-12-02 00:06:53,685 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-53
+2026-12-02 00:06:53,688 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-126
+2026-12-02 00:06:53,688 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-126
+2026-12-02 00:06:53,684 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-157
+2026-12-02 00:06:53,689 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-157
+2026-12-02 00:06:53,683 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-6
+2026-12-02 00:06:53,690 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-6
+2026-12-02 00:06:53,689 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-83
+2026-12-02 00:06:53,689 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-161
+2026-12-02 00:06:53,690 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-83
+2026-12-02 00:06:53,687 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-123
+2026-12-02 00:06:53,690 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-123
+2026-12-02 00:06:53,686 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-90
+2026-12-02 00:06:53,690 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-90
+2026-12-02 00:06:53,690 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-161
+2026-12-02 00:06:53,785 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-42
+2026-12-02 00:06:53,788 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-93
+2026-12-02 00:06:53,788 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-85
+2026-12-02 00:06:53,788 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-42
+2026-12-02 00:06:53,789 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-152
+2026-12-02 00:06:53,788 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-93
+2026-12-02 00:06:53,788 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-92
+2026-12-02 00:06:53,790 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-92
+2026-12-02 00:06:53,790 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-152
+2026-12-02 00:06:53,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-91
+2026-12-02 00:06:53,791 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-91
+2026-12-02 00:06:53,789 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-85
+2026-12-02 00:06:53,790 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-56
+2026-12-02 00:06:53,792 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-56
+2026-12-02 00:06:53,890 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-159
+2026-12-02 00:06:53,891 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-159
+2026-12-02 00:06:53,890 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-19
+2026-12-02 00:06:53,890 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-199
+2026-12-02 00:06:53,893 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-19
+2026-12-02 00:06:53,892 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-87
+2026-12-02 00:06:53,894 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-162
+2026-12-02 00:06:53,894 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-162
+2026-12-02 00:06:53,894 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-199
+2026-12-02 00:06:53,894 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-87
+2026-12-02 00:06:54,003 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-128
+2026-12-02 00:06:54,004 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-128
+2026-12-02 00:06:54,086 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-89
+2026-12-02 00:06:54,086 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-97
+2026-12-02 00:06:54,087 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-89
+2026-12-02 00:06:54,086 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-4
+2026-12-02 00:06:54,087 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-97
+2026-12-02 00:06:54,087 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-98
+2026-12-02 00:06:54,088 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-4
+2026-12-02 00:06:54,088 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-98
+2026-12-02 00:06:54,089 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-164
+2026-12-02 00:06:54,089 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-164
+2026-12-02 00:06:54,180 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-68
+2026-12-02 00:06:54,183 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-68
+2026-12-02 00:06:54,186 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-88
+2026-12-02 00:06:54,187 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-88
+2026-12-02 00:06:54,187 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-67
+2026-12-02 00:06:54,187 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-67
+2026-12-02 00:06:54,279 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-45
+2026-12-02 00:06:54,279 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-133
+2026-12-02 00:06:54,283 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-45
+2026-12-02 00:06:54,282 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-27
+2026-12-02 00:06:54,280 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-125
+2026-12-02 00:06:54,287 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-125
+2026-12-02 00:06:54,280 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-95
+2026-12-02 00:06:54,288 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-95
+2026-12-02 00:06:54,287 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-27
+2026-12-02 00:06:54,285 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-37
+2026-12-02 00:06:54,284 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-130
+2026-12-02 00:06:54,284 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-102
+2026-12-02 00:06:54,289 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-130
+2026-12-02 00:06:54,289 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-37
+2026-12-02 00:06:54,289 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-102
+2026-12-02 00:06:54,288 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-133
+2026-12-02 00:06:54,290 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-35
+2026-12-02 00:06:54,291 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-35
+2026-12-02 00:06:54,380 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-103
+2026-12-02 00:06:54,381 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-103
+2026-12-02 00:06:54,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-23
+2026-12-02 00:06:54,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-55
+2026-12-02 00:06:54,389 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-23
+2026-12-02 00:06:54,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-131
+2026-12-02 00:06:54,389 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-167
+2026-12-02 00:06:54,390 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-167
+2026-12-02 00:06:54,389 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-94
+2026-12-02 00:06:54,390 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-96
+2026-12-02 00:06:54,391 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-94
+2026-12-02 00:06:54,390 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-55
+2026-12-02 00:06:54,390 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-131
+2026-12-02 00:06:54,391 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-96
+2026-12-02 00:06:54,480 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-46
+2026-12-02 00:06:54,482 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-129
+2026-12-02 00:06:54,483 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-52
+2026-12-02 00:06:54,483 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-46
+2026-12-02 00:06:54,483 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-129
+2026-12-02 00:06:54,485 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-134
+2026-12-02 00:06:54,485 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-52
+2026-12-02 00:06:54,486 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-165
+2026-12-02 00:06:54,489 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-165
+2026-12-02 00:06:54,487 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-134
+2026-12-02 00:06:54,489 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-24
+2026-12-02 00:06:54,489 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-166
+2026-12-02 00:06:54,490 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-24
+2026-12-02 00:06:54,490 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-166
+2026-12-02 00:06:54,493 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-105
+2026-12-02 00:06:54,493 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-105
+2026-12-02 00:06:54,582 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-101
+2026-12-02 00:06:54,582 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-101
+2026-12-02 00:06:54,582 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-170
+2026-12-02 00:06:54,583 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Lecture : GET /api/products 1-127
+2026-12-02 00:06:54,583 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-170
+2026-12-02 00:06:54,584 INFO o.a.j.t.JMeterThread: Thread finished: Lecture : GET /api/products 1-127
+2026-12-02 00:06:54,585 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-02 00:06:54,589 INFO o.a.j.r.Summariser: summary +   1655 in 00:00:25 =   67.5/s Avg:  2922 Min:  2399 Max:  3598 Err:     0 (0.00%) Active: 0 Started: 200 Finished: 200
+2026-12-02 00:06:54,590 INFO o.a.j.r.Summariser: summary =   4312 in 00:01:03 =   68.0/s Avg:  2631 Min:    20 Max:  3598 Err:     0 (0.00%)
